@@ -7,3 +7,9 @@
 [submodule "projects/USBArmyKnife"]
 	path = projects/USBArmyKnife
 	url = https://github.com/i-am-shodan/USBArmyKnife.git
+[submodule "projects/usb-keyring"]
+	path = projects/usb-keyring
+	url = https://github.com/alfem/usb-keyring.git
+[submodule "projects/S3_LVGL_TOUCH_UI-Example"]
+	path = projects/S3_LVGL_TOUCH_UI-Example
+	url = https://github.com/0x1iii1ii/S3_LVGL_TOUCH_UI-Example.git
