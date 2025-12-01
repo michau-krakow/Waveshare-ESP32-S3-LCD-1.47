@@ -1,0 +1,9 @@
+[submodule "projects/animation_clock"]
+	path = projects/animation_clock
+	url = https://github.com/moononournation/animation_clock.git
+[submodule "projects/jcorp-nomad"]
+	path = projects/jcorp-nomad
+	url = https://github.com/Jstudner/jcorp-nomad.git
+[submodule "projects/USBArmyKnife"]
+	path = projects/USBArmyKnife
+	url = https://github.com/i-am-shodan/USBArmyKnife.git
