@@ -1,0 +1,13 @@
+copied from https://cults3d.com/en/3d-model/tool/case-for-waveshare-esp32-s3-1-47inch-with-keyring
+
+Lincesed under CULTS CU license.
+
+CULTS CU - Commercial Use
+
+You are authorized to:
+- Print — sell and distribute 3D prints of the 3D model and its adapted models for any use, including commercial use, in unlimited quantities;
+- Adapt — remix, transform and create from the digital files of the 3D model.
+
+What is not allowed:
+- No sharing of your 3D prints, nor adaptation of the 3D model without attribution;
+- No distribution, sale, donation or exchange of the digital files of the 3D model and the digital files of 3D models adapted from it.

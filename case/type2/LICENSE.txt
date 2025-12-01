@@ -1,0 +1,16 @@
+https://cults3d.com/en/3d-model/various/waveshare-esp32-s3-lcd-1-47-usb-case
+
+CC BY-NC - Attribution - Non commercial
+
+You are authorized to:
+
+- Share — copy, distribute and communicate the material by any means and in any format;
+- Adapt — remix, transform and create from the material.
+
+What is not allowed:
+
+- No sharing or adaptation without attribution;
+- No commercial use.
+
+The terms of this license are defined by Attribution 4.0 International (CC BY-NC 4.0).
+https://creativecommons.org/licenses/by-nc/4.0/deed.en
